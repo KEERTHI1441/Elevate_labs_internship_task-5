@@ -1,0 +1,38 @@
+Network Traffic Analysis – Task 5
+
+Objective:
+To capture live network traffic using Wireshark on Kali Linux, filter by protocol, and identify at least three different protocols.
+
+Capture Details:
+- Tool: Wireshark (vX.X)
+- Capture Duration: ~1 minute
+- Traffic Generated: Ping to google.com (ping -c 4 google.com)
+- Sanitization: Sensitive IP and MAC addresses masked before sharing.
+
+Observed Protocols:
+1. ICMP (Internet Control Message Protocol)
+   - Purpose: Used for network diagnostics (ping).
+   - Example Observed:
+     - Echo Request sent to Google's server.
+     - Echo Reply received confirming host is reachable.
+
+2. DNS (Domain Name System)
+   - Purpose: Resolves domain names to IP addresses.
+   - Example Observed:
+     - Query for `google.com`
+     - Response with IP address (masked for privacy).
+
+3. ARP (Address Resolution Protocol)
+   - Purpose: Maps IP addresses to MAC addresses in the local network.
+   - Example Observed:
+     - Request: "Who has [IP]?"
+     - Reply: "[IP] is at [MAC]" (MAC masked).
+
+Conclusion:
+The capture confirmed the normal sequence of network activity for a ping:
+- DNS resolution of the domain name.
+- ARP resolution to find MAC address.
+- ICMP packets exchanged to test connectivity.
+
+Files:
+- network_task5_safe.pcap (sanitized packet capture)
