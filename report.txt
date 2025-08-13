@@ -6,6 +6,7 @@ To capture live network traffic using Wireshark on Kali Linux, filter by protoco
 Capture Details:
 - Tool: Wireshark (vX.X)
 - Capture Duration: ~1 minute
+- Active Interface: eth0
 - Traffic Generated: Ping to google.com (ping -c 4 google.com)
 - Sanitization: Sensitive IP and MAC addresses masked before sharing.
 

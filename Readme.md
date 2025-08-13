@@ -13,7 +13,7 @@ Capture live network packets, identify basic protocols, and analyze their role i
    wireshark &
 ````
 
-2. Selected active network interface (`wlan0`) and started capture.
+2. Selected active network interface (`eth0`) and started capture.
 3. In a terminal, generated traffic:
 
    ```bash
