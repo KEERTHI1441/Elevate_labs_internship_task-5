@@ -9,7 +9,7 @@ Capture live network packets, identify basic protocols, and analyze their role i
 
 ## Steps Performed
 1. Opened Wireshark from terminal:
-   ```bash
+```bash
    wireshark &
 ````
 
